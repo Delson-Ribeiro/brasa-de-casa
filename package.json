@@ -1,0 +1,19 @@
+{
+  "name": "brasa-de-casa",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "loja": "node scripts/iniciar.mjs",
+    "qrcodes": "node scripts/qrcodes.mjs"
+  },
+  "dependencies": {
+    "next": "16.2.6",
+    "next-auth": "^4.24.14",
+    "qrcode": "^1.5.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}
